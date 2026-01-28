@@ -1,3 +1,5 @@
+package org.firstinspires.ftc.teamcode.ZenkaiControl;
+
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.qualcomm.robotcore.hardware.HardwareMap;
@@ -64,7 +66,7 @@ public class Shooter {
     }
     
     // --------- sistema switch -------------------
-    /*boolean cliqueAtualRBumper = gamepad2.right_bumper; Copia e cola isso no while(opModeIsActive)
+    /*boolean cliqueAtualRBumper = gamepad2.right_bumper; // Copia e cola isso no while(opModeIsActive)
         
         // Toggle com Right Bumper
         if (cliqueAtualRBumper && !estadoAnteriorRBumper) {

@@ -1,8 +1,12 @@
+package org.firstinspires.ftc.teamcode;
+
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.qualcomm.robotcore.util.Range;
+import org.firstinspires.ftc.teamcode.ZenkaiControl;
+
 
 @Autonomous(name="Autonomo Red goal", group="Concept")
 public class AutonomoR_Zenkai extends LinearOpMode {
