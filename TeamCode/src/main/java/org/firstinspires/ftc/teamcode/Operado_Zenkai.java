@@ -5,21 +5,36 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.qualcomm.robotcore.util.Range;
+<<<<<<< HEAD
+import org.firstinspires.ftc.teamcode.ZenkaiControl.DriveTrain;
+import org.firstinspires.ftc.teamcode.ZenkaiControl.Shooter;
+import org.firstinspires.ftc.teamcode.ZenkaiControl.intake;
+=======
 import org.firstinspires.ftc.teamcode.ZenkaiControl;
+>>>>>>> 34c41697c6a87c3837a368c1e93c55600f6f5c00
 
 @TeleOp(name="Operado Zenkai 2026", group="Concept")
 public class Operado_Zenkai extends LinearOpMode {
     
     private Shooter shooter;
-    private Intake intake;
+    private intake inTake;
     private DriveTrain driveTrain;
 
     @Override
     public void runOpMode() {
 
-        shooter = new configShooter(hardwareMap);
-        driveTrain = new configDriveTrain(hardwareMap);
-        intake = new configInTake(hardwareMap);
+        //shooter = new configShooter(hardwareMap);
+        //driveTrain = new configDriveTrain(hardwareMap);
+        //intake = new configInTake(hardwareMap);
+        
+        shooter = new Shooter();
+        inTake = new intake();
+        driveTrain = new DriveTrain();
+        
+        
+        shooter.configShooter(hardwareMap);
+        driveTrain.configDriveTrain(hardwareMap);
+        inTake.configInTake(hardwareMap);
 
         waitForStart();
 
@@ -45,11 +60,11 @@ public class Operado_Zenkai extends LinearOpMode {
                 // --------------- InTake -------------------
 
         if (gamepad2.right_trigger > 0.1) {
-            intake.coletar();
+            inTake.coletar();
         } else if (gamepad2.left_trigger > 0.1) {
-            intake.ejetar();
+            inTake.ejetar();
         } else {
-            intake.parar();
+            inTake.parar();
         }
 
         // -----------------------------------------
